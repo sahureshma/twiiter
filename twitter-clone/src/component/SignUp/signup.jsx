@@ -44,7 +44,7 @@ export default function Signup() {
 
     localStorage.setItem(input.email, JSON.stringify(input));
     alert("Sign-Up Successfully");
-    navigate("/");                            // navigate to sign in page
+    navigate("/");                            
   };
   return (
     <>
